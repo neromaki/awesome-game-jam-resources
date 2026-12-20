@@ -11,6 +11,7 @@ If you spot a broken link, or know of a resource which would benefit the list, p
 * [Game Jams](#game-jams)
 * [Engines](#engines)
   * [Tutorials](#tutorials)
+* [Tools](#tools)
 
 *[Assets](#assets)
   * [Icons](#icons)
@@ -27,6 +28,10 @@ If you spot a broken link, or know of a resource which would benefit the list, p
 ## Engines
 
 * [Unity](https://unity3d.com/) - Popular, rounded game engine for 2D and 3D
+
+## Tools
+
+* [PixelArtHive](https://pixelarthive.com/) - Free browser-based tool to convert images to pixel art and upscale sprites without blur.
 
 ## How to Contribute
 
