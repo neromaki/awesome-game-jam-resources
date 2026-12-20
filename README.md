@@ -10,8 +10,8 @@ If you spot a broken link, or know of a resource which would benefit the list, p
 
 * [Game Jams](#game-jams)
 * [Engines](#engines)
-* [Tools](#tools)
   * [Tutorials](#tutorials)
+* [Tools](#tools)
 
 *[Assets](#assets)
   * [Icons](#icons)
